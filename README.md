@@ -1,4 +1,4 @@
-# Olá, eu sou o Rivaldo Araújo! 👋
+# Olá, eu sou o Rivaldo De Araújo! 👋
 
 Sou estudante de **Engenharia da Computação** e **Desenvolvedor Android** focado em criar aplicativos nativos com **Kotlin**, **Java** e **Jetpack Compose**. Estou em constante evolução técnica e aberto a oportunidades de **Estágio ou Desenvolvedor Android Júnior**.
 
