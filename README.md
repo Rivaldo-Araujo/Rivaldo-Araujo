@@ -4,7 +4,7 @@ Sou estudante de **Engenharia da Computação** e **Desenvolvedor Android** foca
 
 ---
 
-### 🚀 Tecnologias e Ferramentas que estudo e utilizo
+### 🚀 Tecnologias e ferramentas que estudo e utilizo
 - **Linguagens:** Kotlin, Java
 - **Android:** Android Studio, Jetpack Compose, XML
 - **Arquitetura & Boas Práticas:** MVVM
